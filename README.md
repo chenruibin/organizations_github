@@ -1,3 +1,5 @@
+
+
 # Organizations github list
 >互联网公司Github汇总
 
@@ -285,8 +287,7 @@
 - [arduino](https://github.com/arduino/)
 - [BVLC](https://github.com/BVLC)
 - [Distributed (Deep) Machine Learning Community](https://github.com/dmlc)
-- [Laboratoire d’Informatique des Systèmes Adaptatifs
-](https://github.com/lisa-lab)
+- [Laboratoire d’Informatique des Systèmes Adaptatifs](https://github.com/lisa-lab)
 - [pingcap](https://github.com/pingcap)
 - [power-assert-js](https://github.com/power-assert-js)
 - [socketio](https://github.com/socketio)
